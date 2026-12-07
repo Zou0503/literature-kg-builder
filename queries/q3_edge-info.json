@@ -1,0 +1,9 @@
+{
+  "subject": "mSPCN-ULM",
+  "object": "3-4 orders of magnitude faster data processing than CS-ULM",
+  "relation_type": "supports",
+  "condition": "GPU acceleration",
+  "source_id": "primary",
+  "paragraph_id": "sec-5-p-3",
+  "evidence_quote": "the computational time of mSPCN-ULM is further shortened to ∼ 6 sec/frame in the simulation and ∼ 23 sec/frame in the experiment 1, which are at least 3-4 orders of magnitude faster than those of CS-ULM"
+}

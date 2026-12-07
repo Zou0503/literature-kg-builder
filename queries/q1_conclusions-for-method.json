@@ -1,0 +1,102 @@
+{
+  "query": "conclusions-for-method",
+  "method_label": "mSPCN-ULM",
+  "count": 5,
+  "results": [
+    {
+      "conclusion": {
+        "entity_id": "n-019",
+        "label": "high localization precision and reliability under high-density MBs",
+        "entity_type": "conclusion",
+        "source_id": "primary",
+        "paragraph_id": "p-002",
+        "evidence_quote": "even if under high-density condition (6.4 MBs/mm 2 ), a high localization precision ( ∼ 28 µ m in the lateral direction and ∼ 24 µ m in the axial direction) and a high localization reliability (Jaccard index of 0.66) can be obtained by mSPCN-ULM, compared to CS-ULM"
+      },
+      "edge": {
+        "subject": "mSPCN-ULM",
+        "object": "high localization precision and reliability under high-density MBs",
+        "relation_type": "supports",
+        "condition": "high-density condition (6.4 MBs/mm 2 ), numerical simulations",
+        "source_id": "primary",
+        "paragraph_id": "p-002",
+        "evidence_quote": "even if under high-density condition (6.4 MBs/mm 2 ), a high localization precision ( ∼ 28 µ m in the lateral direction and ∼ 24 µ m in the axial direction) and a high localization reliability (Jaccard index of 0.66) can be obtained by mSPCN-ULM, compared to CS-ULM"
+      }
+    },
+    {
+      "conclusion": {
+        "entity_id": "n-020",
+        "label": "in vivo detection and separation of microvessels",
+        "entity_type": "conclusion",
+        "source_id": "primary",
+        "paragraph_id": "p-002",
+        "evidence_quote": "with plane wave scan at a transmit center frequency of 15.625 MHz, microvessels with diameters of ∼ 17 µ m can be detected and adjacent microvessels with a distance of ∼ 42 µ m can be separated"
+      },
+      "edge": {
+        "subject": "mSPCN-ULM",
+        "object": "in vivo detection and separation of microvessels",
+        "relation_type": "supports",
+        "condition": "in vivo experiments, plane wave scan at 15.625 MHz transmit center frequency",
+        "source_id": "primary",
+        "paragraph_id": "p-002",
+        "evidence_quote": "with plane wave scan at a transmit center frequency of 15.625 MHz, microvessels with diameters of ∼ 17 µ m can be detected and adjacent microvessels with a distance of ∼ 42 µ m can be separated"
+      }
+    },
+    {
+      "conclusion": {
+        "entity_id": "n-021",
+        "label": "3-4 orders of magnitude faster data processing than CS-ULM",
+        "entity_type": "conclusion",
+        "source_id": "primary",
+        "paragraph_id": "sec-5-p-3",
+        "evidence_quote": "which are at least 3-4 orders of magnitude faster than those of CS-ULM ( Tables VII and X )"
+      },
+      "edge": {
+        "subject": "mSPCN-ULM",
+        "object": "3-4 orders of magnitude faster data processing than CS-ULM",
+        "relation_type": "supports",
+        "condition": "GPU acceleration",
+        "source_id": "primary",
+        "paragraph_id": "sec-5-p-3",
+        "evidence_quote": "the computational time of mSPCN-ULM is further shortened to ∼ 6 sec/frame in the simulation and ∼ 23 sec/frame in the experiment 1, which are at least 3-4 orders of magnitude faster than those of CS-ULM"
+      }
+    },
+    {
+      "conclusion": {
+        "entity_id": "n-022",
+        "label": "no parameter tuning needed after training",
+        "entity_type": "conclusion",
+        "source_id": "primary",
+        "paragraph_id": "p-010",
+        "evidence_quote": "mSPCN-ULM opens the door to implement ULM with fast data-processing speed, high imaging accuracy, short data-acquisition time, and high flexibility (robustness to parameters) characteristics."
+      },
+      "edge": {
+        "subject": "mSPCN-ULM",
+        "object": "no parameter tuning needed after training",
+        "relation_type": "supports",
+        "condition": "once the network is trained",
+        "source_id": "primary",
+        "paragraph_id": "p-010",
+        "evidence_quote": "mSPCN-ULM opens the door to implement ULM with fast data-processing speed, high imaging accuracy, short data-acquisition time, and high flexibility (robustness to parameters) characteristics."
+      }
+    },
+    {
+      "conclusion": {
+        "entity_id": "n-023",
+        "label": "DL-based methods obtain superior localization capability than CS-ULM and Centroid",
+        "entity_type": "conclusion",
+        "source_id": "primary",
+        "paragraph_id": "sec-4-p-8",
+        "evidence_quote": "the DL-based methods (mSPCN-ULM, mUnet-ULM, and mDensenet-ULM) obtain superior localization capability (localization precision and localization reliability) than the sparsity-driven method (CS-ULM), especially than the conventional single-emitter localization method (Centroid)"
+      },
+      "edge": {
+        "subject": "mSPCN-ULM",
+        "object": "DL-based methods obtain superior localization capability than CS-ULM and Centroid",
+        "relation_type": "supports",
+        "condition": "numerical simulations, MB densities 1.6-6.4 MBs/mm 2",
+        "source_id": "primary",
+        "paragraph_id": "sec-4-p-8",
+        "evidence_quote": "the DL-based methods (mSPCN-ULM, mUnet-ULM, and mDensenet-ULM) obtain superior localization capability (localization precision and localization reliability) than the sparsity-driven method (CS-ULM), especially than the conventional single-emitter localization method (Centroid)"
+      }
+    }
+  ]
+}
