@@ -1,0 +1,33 @@
+{
+  "case_id": "",
+  "papers": [
+    {"source_id": "primary", "role": "primary", "metadata": {}},
+    {"source_id": "secondary", "role": "secondary", "metadata": {}}
+  ],
+  "nodes": [
+    {
+      "entity_id": "",
+      "label": "",
+      "entity_type": "method | material | metric | conclusion",
+      "source_id": "",
+      "paragraph_id": "",
+      "evidence_quote": ""
+    }
+  ],
+  "edges": [
+    {
+      "subject_id": "",
+      "object_id": "",
+      "relation_type": "uses | compares_with | supports | contradicts",
+      "source_id": "",
+      "paragraph_id": "",
+      "evidence_quote": "",
+      "condition": ""
+    }
+  ],
+  "merge_decisions": [
+    {"node_ids": ["", ""], "decision": "merge | not_merge", "reason": ""}
+  ],
+  "status": "ok | partial | 无法判断",
+  "uncertainties": []
+}
